@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kghelectric.com/sitemap.xml
